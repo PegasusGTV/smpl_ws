@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/sbpl_kdl_robot_model/share/sbpl_kdl_robot_model/cmake/sbpl_kdl_robot_modelConfig.cmake

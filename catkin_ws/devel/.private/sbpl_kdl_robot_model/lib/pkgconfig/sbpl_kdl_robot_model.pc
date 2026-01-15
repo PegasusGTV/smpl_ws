@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/devel/.private/sbpl_kdl_robot_model
+
+Name: sbpl_kdl_robot_model
+Description: Description of sbpl_kdl_robot_model
+Version: 0.0.0
+Cflags: -I/home/ros/project/catkin_ws/src/smpl/sbpl_kdl_robot_model/include -I/usr/share/orocos_kdl/cmake/../../../include -I/usr/include/eigen3 -I/home/ros/project/catkin_ws/devel/lib/cmake/smpl/../../../include
+Libs: -L${prefix}/lib -lsbpl_kdl_robot_model -lorocos-kdl /home/ros/project/catkin_ws/devel/lib/libsmpl.so.0.0.0
+Requires: roscpp smpl_urdf_robot_model urdf

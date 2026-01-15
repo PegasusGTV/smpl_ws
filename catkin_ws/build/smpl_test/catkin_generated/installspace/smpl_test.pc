@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/install
+
+Name: smpl_test
+Description: Description of smpl_test
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

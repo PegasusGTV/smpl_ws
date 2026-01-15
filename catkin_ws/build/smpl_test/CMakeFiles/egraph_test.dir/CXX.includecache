@@ -1,0 +1,34 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/ros/project/catkin_ws/devel/include/smpl/graph/experience_graph.h
+cstdlib
+-
+vector
+-
+smpl/types.h
+-
+
+/home/ros/project/catkin_ws/devel/include/smpl/types.h
+functional
+-
+unordered_map
+-
+vector
+-
+boost/functional/hash.hpp
+-
+
+/home/ros/project/catkin_ws/src/smpl/smpl_test/src/egraph_test.cpp
+algorithm
+-
+boost/test/unit_test.hpp
+-
+smpl/graph/experience_graph.h
+-
+

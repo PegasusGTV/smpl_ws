@@ -1,0 +1,5 @@
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ompl_interface/cmake/smpl_ompl_interfaceConfig-version.cmake
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ompl_interface/cmake/smpl_ompl_interfaceConfig.cmake
+Symlinking /home/ros/project/catkin_ws/devel/lib/libsmpl_ompl_interface.so
+Symlinking /home/ros/project/catkin_ws/devel/lib/smpl_ompl_interface/smpl_ompl_test
+Symlinking /home/ros/project/catkin_ws/devel/lib/pkgconfig/smpl_ompl_interface.pc

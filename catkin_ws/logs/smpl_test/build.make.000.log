@@ -1,0 +1,41 @@
+[35m[1mScanning dependencies of target octree_test[0m
+[35m[1mScanning dependencies of target sparse_binary_grid_test[0m
+[35m[1mScanning dependencies of target egraph_test[0m
+[35m[1mScanning dependencies of target debug_vis_demo[0m
+[35m[1mScanning dependencies of target sparse_grid_test[0m
+[35m[1mScanning dependencies of target occupancy_grid_test[0m
+[35m[1mScanning dependencies of target visualizer_test[0m
+[35m[1mScanning dependencies of target csv_parser_test[0m
+[35m[1mScanning dependencies of target xytheta[0m
+[35m[1mScanning dependencies of target callPlanner[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/sparse_binary_grid_test.dir/src/sparse_binary_grid_test.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/csv_parser_test.dir/src/csv_parser_test.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/octree_test.dir/src/octree_tests.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/egraph_test.dir/src/egraph_test.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/sparse_grid_test.dir/src/sparse_grid_test.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/visualizer_test.dir/src/visualizer_test.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/occupancy_grid_test.dir/src/occupancy_grid_test.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/debug_vis_demo.dir/src/debug_vis_demo.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/xytheta.dir/src/xytheta.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/callPlanner.dir/src/collision_space_scene.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/callPlanner.dir/src/call_planner.cpp.o[0m
+[ 57%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/csv_parser_test[0m
+[ 57%] Built target csv_parser_test
+[ 61%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/octree_test[0m
+[ 61%] Built target octree_test
+[ 66%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/sparse_binary_grid_test[0m
+[ 66%] Built target sparse_binary_grid_test
+[ 71%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/egraph_test[0m
+[ 76%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/sparse_grid_test[0m
+[ 76%] Built target sparse_grid_test
+[ 76%] Built target egraph_test
+[ 80%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/visualizer_test[0m
+[ 85%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/xytheta[0m
+[ 85%] Built target xytheta
+[ 85%] Built target visualizer_test
+[ 90%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/occupancy_grid_test[0m
+[ 90%] Built target occupancy_grid_test
+[ 95%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/debug_vis_demo[0m
+[ 95%] Built target debug_vis_demo
+[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_test/lib/smpl_test/callPlanner[0m
+[100%] Built target callPlanner

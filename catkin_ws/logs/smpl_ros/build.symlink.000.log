@@ -1,0 +1,4 @@
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig.cmake
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig-version.cmake
+Symlinking /home/ros/project/catkin_ws/devel/lib/libsmpl_ros.so
+Symlinking /home/ros/project/catkin_ws/devel/lib/pkgconfig/smpl_ros.pc

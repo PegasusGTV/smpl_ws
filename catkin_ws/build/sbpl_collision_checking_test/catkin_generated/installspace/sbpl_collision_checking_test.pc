@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/install
+
+Name: sbpl_collision_checking_test
+Description: Description of sbpl_collision_checking_test
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

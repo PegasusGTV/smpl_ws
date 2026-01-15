@@ -1,0 +1,4 @@
+Symlinking /home/ros/project/catkin_ws/devel/share/leatherman/cmake/leathermanConfig-version.cmake
+Symlinking /home/ros/project/catkin_ws/devel/share/leatherman/cmake/leathermanConfig.cmake
+Symlinking /home/ros/project/catkin_ws/devel/lib/libleatherman.so
+Symlinking /home/ros/project/catkin_ws/devel/lib/pkgconfig/leatherman.pc

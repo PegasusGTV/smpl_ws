@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ros/project/catkin_ws/devel/.private/smpl_ompl_interface/setup.sh

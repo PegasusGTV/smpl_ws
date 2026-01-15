@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/smpl_urdf_robot_model/share/smpl_urdf_robot_model/cmake/smpl_urdf_robot_modelConfig.cmake

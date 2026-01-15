@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/install
+
+Name: sbpl_collision_checking
+Description: Description of sbpl_collision_checking
+Version: 0.0.0
+Cflags: -I${prefix}/include -I/usr/include/eigen3 -I/usr/include -I/opt/ros/noetic/include -I/home/ros/project/catkin_ws/devel/lib/cmake/smpl/../../../include
+Libs: -L${prefix}/lib -lsbpl_collision_checking /opt/ros/noetic/lib/liboctomap.so /opt/ros/noetic/lib/liboctomath.so /home/ros/project/catkin_ws/devel/lib/libsmpl.so.0.0.0
+Requires: eigen_conversions geometric_shapes geometry_msgs leatherman moveit_core moveit_msgs octomap_msgs roscpp smpl_ros sensor_msgs shape_msgs urdf visualization_msgs

@@ -1,0 +1,13 @@
+[35m[1mScanning dependencies of target leatherman[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/stl.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/bresenham.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/print.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/profile.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/binvox.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/file.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/mesh_resource.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/mesh_processing.cpp.o[0m
+[ 90%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/viz.cpp.o[0m
+[ 90%] [32mBuilding CXX object CMakeFiles/leatherman.dir/src/utils.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/ros/project/catkin_ws/devel/.private/leatherman/lib/libleatherman.so[0m
+[100%] Built target leatherman

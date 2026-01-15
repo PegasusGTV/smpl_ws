@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/smpl_test/share/smpl_test/cmake/smpl_testConfig.cmake

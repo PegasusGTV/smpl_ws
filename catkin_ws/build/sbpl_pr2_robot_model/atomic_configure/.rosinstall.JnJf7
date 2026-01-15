@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ros/project/catkin_ws/devel/.private/sbpl_pr2_robot_model/setup.sh

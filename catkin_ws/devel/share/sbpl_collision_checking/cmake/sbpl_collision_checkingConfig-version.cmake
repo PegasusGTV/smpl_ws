@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/sbpl_collision_checking/share/sbpl_collision_checking/cmake/sbpl_collision_checkingConfig-version.cmake

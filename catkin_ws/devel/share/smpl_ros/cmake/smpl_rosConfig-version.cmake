@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/smpl_ros/share/smpl_ros/cmake/smpl_rosConfig-version.cmake

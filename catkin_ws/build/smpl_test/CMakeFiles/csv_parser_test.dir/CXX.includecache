@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/ros/project/catkin_ws/devel/include/smpl/csv_parser.h
+stdio.h
+-
+istream
+-
+string
+-
+vector
+-
+
+/home/ros/project/catkin_ws/src/smpl/smpl_test/src/csv_parser_test.cpp
+stdio.h
+-
+fstream
+-
+iostream
+-
+smpl/csv_parser.h
+-
+
