@@ -1,12 +1,3 @@
-[35m[1mScanning dependencies of target test_space[0m
-[35m[1mScanning dependencies of target benchmark[0m
-[35m[1mScanning dependencies of target test_collision_model[0m
-[ 50%] [32mBuilding CXX object CMakeFiles/test_space.dir/src/test_collision_space.cpp.o[0m
-[ 50%] [32mBuilding CXX object CMakeFiles/benchmark.dir/src/benchmark_cc.cpp.o[0m
-[ 50%] [32mBuilding CXX object CMakeFiles/test_collision_model.dir/src/test_collision_model.cpp.o[0m
-[ 66%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/sbpl_collision_checking_test/lib/sbpl_collision_checking_test/test_space[0m
-[ 83%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/sbpl_collision_checking_test/lib/sbpl_collision_checking_test/test_collision_model[0m
-[ 83%] Built target test_space
-[ 83%] Built target test_collision_model
-[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/sbpl_collision_checking_test/lib/sbpl_collision_checking_test/benchmark[0m
 [100%] Built target benchmark
+[100%] Built target test_collision_model
+[100%] Built target test_space

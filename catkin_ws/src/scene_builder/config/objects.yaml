@@ -1,0 +1,353 @@
+base:
+  name: "base"
+  mesh_stl_name: "LEU_Base.STL"
+  pose:
+    position:
+      x: 0.74
+      y: 0.112
+      z: 0.960
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+screw_holder:
+  name: "screw_holder"
+  mesh_stl_name: "screw_holder_v2_m5.STL"
+  pose:
+    position:
+      x: 1.16
+      y: 0.5
+      z: 0.955
+    orientation:
+      x: 0.70710678
+      y: 0.0
+      z: 0.0
+      w: 0.70710678
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object1:
+  name: "object1"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.1
+      y: 0.84
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.982
+      y: 0.053
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object2:
+  name: "object2"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.1
+      y: 0.94
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.982
+      y: 0.0
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object3:
+  name: "object3"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.1
+      y: 1.04
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.982
+      y: -0.052
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object4:
+  name: "object4"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.0
+      y: 0.84
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.90
+      y: 0.053
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object5:
+  name: "object5"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.0
+      y: 0.94
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.90
+      y: 0.0
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object6:
+  name: "object6"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: 0.0
+      y: 1.04
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.90
+      y: -0.052
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object7:
+  name: "object7"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: -0.1
+      y: 0.84
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.818
+      y: 0.052
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object8:
+  name: "object8"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: -0.1
+      y: 0.94
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.818
+      y: 0.0
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+
+object9:
+  name: "object9"
+  mesh_stl_name: "LEU_Tool.STL"
+  pose:
+    position:
+      x: -0.1
+      y: 1.04
+      z: 1.01
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  relative_pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.105
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+  goal:
+    position:
+      x: 0.818
+      y: -0.053
+      z: 1.14
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0

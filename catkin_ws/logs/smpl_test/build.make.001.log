@@ -1,0 +1,10 @@
+[ 33%] Built target csv_parser_test
+[ 33%] Built target octree_test
+[ 38%] Built target sparse_grid_test
+[ 38%] Built target egraph_test
+[ 47%] Built target sparse_binary_grid_test
+[ 57%] Built target visualizer_test
+[ 66%] Built target occupancy_grid_test
+[ 76%] Built target debug_vis_demo
+[ 85%] Built target xytheta
+[100%] Built target callPlanner

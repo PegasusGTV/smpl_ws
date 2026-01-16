@@ -1,8 +1,2 @@
-[35m[1mScanning dependencies of target sbpl_kdl_robot_model[0m
-[ 25%] [32mBuilding CXX object CMakeFiles/sbpl_kdl_robot_model.dir/src/kdl_robot_model.cpp.o[0m
-[ 50%] [32m[1mLinking CXX shared library /home/ros/project/catkin_ws/devel/.private/sbpl_kdl_robot_model/lib/libsbpl_kdl_robot_model.so[0m
 [ 50%] Built target sbpl_kdl_robot_model
-[35m[1mScanning dependencies of target test_kdl[0m
-[ 75%] [32mBuilding CXX object CMakeFiles/test_kdl.dir/src/test_kdl_robot_model.cpp.o[0m
-[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/sbpl_kdl_robot_model/lib/sbpl_kdl_robot_model/test_kdl[0m
 [100%] Built target test_kdl

@@ -1,0 +1,142 @@
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/angles.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/bfs3d/bfs3d.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/config.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/ansi.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/console.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/detail/ansi.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/detail/console_ros.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/detail/console_std.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/console/nonstd.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/constants.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/csv_parser.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/debug/colors.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/debug/marker.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/debug/marker_utils.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/debug/visualize.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/chessboard_distance_map.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/detail/distance_map.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/detail/distance_map_common.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/distance_map.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/distance_map_interface.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/edge_euclid_distance_map.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/euclid_distance_map.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/sparse_distance_map.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/extension.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/forward.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/bounding_spheres.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/detail/measure_similarity.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/detail/mesh_utils.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/detail/shortcut.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/detail/voxelize.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/discretize.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/intersect.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/measure_similarity.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/mesh_utils.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/shortcut.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/triangle.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/utils.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/voxel_grid.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/geometry/voxelize.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/action_space.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/adaptive_graph_extension.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/adaptive_workspace_lattice.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/cost_function.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/experience_graph.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/experience_graph_extension.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/goal_constraint.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/manip_lattice.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/manip_lattice_action_space.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/manip_lattice_cbs.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/manip_lattice_egraph.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/motion_primitive.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/robot_planning_space.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/simple_workspace_lattice_action_space.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/workspace_lattice.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/workspace_lattice_action_space.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/workspace_lattice_base.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/workspace_lattice_egraph.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/graph/workspace_lattice_types.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/detail/grid.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/detail/sparse_binary_grid.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/detail/sparse_grid.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/grid.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/sparse_binary_grid.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/grid/sparse_grid.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heap/detail/intrusive_heap.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heap/intrusive_heap.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/attractor_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/bfs_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/egraph_bfs_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/egraph_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/euclid_dist_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/generic_egraph_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/joint_dist_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/multi_frame_bfs_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/robot_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/soft_bfs_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/sparse_egraph_dijkstra_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/heuristic/zero_heuristic.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/occupancy_grid.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/octree/detail/octree.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/octree/detail/octree_base.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/octree/detail/octree_base.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/octree/octree.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/planning_params.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/post_processing.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/robot_model.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/adaptive_planner.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/arastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/awastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/detail/mhastar_base.hpp
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/experience_graph_planner.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/fmhastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/lazy_arastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/lazy_mhastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/lazy_search_interface.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/meta_mhastar_dts.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/mhastar_base.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/mhastarpp.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/smhastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/search/umhastar.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/shapes.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/spatial.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/steer/steer.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/stl/algorithm.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/stl/memory.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/time.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/types.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/unicycle/dubins.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/unicycle/pose_2d.h
+     Removing file: /home/ros/project/catkin_ws/devel/include/smpl/unicycle/unicycle.h
+     Removing file: /home/ros/project/catkin_ws/devel/lib/cmake/smpl/smpl-config-version.cmake
+     Removing file: /home/ros/project/catkin_ws/devel/lib/cmake/smpl/smpl-config.cmake
+     Removing file: /home/ros/project/catkin_ws/devel/lib/cmake/smpl/smpl-targets-release.cmake
+     Removing file: /home/ros/project/catkin_ws/devel/lib/cmake/smpl/smpl-targets.cmake
+     Removing file: /home/ros/project/catkin_ws/devel/lib/libsmpl.so
+     Removing file: /home/ros/project/catkin_ws/devel/lib/libsmpl.so.0.0
+     Removing file: /home/ros/project/catkin_ws/devel/lib/libsmpl.so.0.0.0
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/distance_map/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/heap/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/search/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/console/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/grid/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/octree/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/geometry/detail
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/grid
+Removing directory: /home/ros/project/catkin_ws/devel/lib/cmake/smpl
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/unicycle
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/debug
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/bfs3d
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/heap
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/console
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/search
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/graph
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/geometry
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/distance_map
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/heuristic
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/steer
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/stl
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl/octree
+Removing directory: /home/ros/project/catkin_ws/devel/include/smpl
+Removing directory: /home/ros/project/catkin_ws/devel/lib/cmake

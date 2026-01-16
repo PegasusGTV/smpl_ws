@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/scene_builder/lib/python3/dist-packages/scene_builder/__init__.py

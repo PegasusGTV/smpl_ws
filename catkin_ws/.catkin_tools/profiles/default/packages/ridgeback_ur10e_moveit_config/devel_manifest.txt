@@ -1,0 +1,4 @@
+ridgeback_ur10e_moveit_config
+/home/ros/project/catkin_ws/devel/.private/ridgeback_ur10e_moveit_config/share/ridgeback_ur10e_moveit_config/cmake/ridgeback_ur10e_moveit_configConfig-version.cmake /home/ros/project/catkin_ws/devel/share/ridgeback_ur10e_moveit_config/cmake/ridgeback_ur10e_moveit_configConfig-version.cmake
+/home/ros/project/catkin_ws/devel/.private/ridgeback_ur10e_moveit_config/share/ridgeback_ur10e_moveit_config/cmake/ridgeback_ur10e_moveit_configConfig.cmake /home/ros/project/catkin_ws/devel/share/ridgeback_ur10e_moveit_config/cmake/ridgeback_ur10e_moveit_configConfig.cmake
+/home/ros/project/catkin_ws/devel/.private/ridgeback_ur10e_moveit_config/lib/pkgconfig/ridgeback_ur10e_moveit_config.pc /home/ros/project/catkin_ws/devel/lib/pkgconfig/ridgeback_ur10e_moveit_config.pc

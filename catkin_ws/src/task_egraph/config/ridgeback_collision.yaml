@@ -1,0 +1,22 @@
+collision_model:
+  robot_model:
+    # We map the spheres to YOUR specific link names
+    - name: ur_arm_shoulder_link
+      spheres:
+        - { x: 0.0, y: 0.0, z: 0.0, radius: 0.1 }
+    - name: ur_arm_upper_arm_link
+      spheres:
+        - { x: -0.3, y: 0.0, z: 0.14, radius: 0.08 }
+        - { x: -0.1, y: 0.0, z: 0.14, radius: 0.08 }
+    - name: ur_arm_forearm_link
+      spheres:
+        - { x: -0.25, y: 0.0, z: 0.0, radius: 0.07 }
+    - name: ur_arm_wrist_1_link
+      spheres:
+        - { x: 0.0, y: 0.0, z: 0.0, radius: 0.06 }
+    - name: ur_arm_wrist_2_link
+      spheres:
+        - { x: 0.0, y: 0.0, z: 0.0, radius: 0.06 }
+    - name: ur_arm_wrist_3_link
+      spheres:
+        - { x: 0.0, y: 0.0, z: 0.0, radius: 0.06 }

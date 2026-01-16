@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/scene_builder/share/gennodejs/ros/scene_builder/srv/ObjDeleter.js

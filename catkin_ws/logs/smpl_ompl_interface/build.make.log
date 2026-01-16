@@ -1,8 +1,2 @@
-[35m[1mScanning dependencies of target smpl_ompl_interface[0m
-[ 25%] [32mBuilding CXX object CMakeFiles/smpl_ompl_interface.dir/src/ompl_interface.cpp.o[0m
-[ 50%] [32m[1mLinking CXX shared library /home/ros/project/catkin_ws/devel/.private/smpl_ompl_interface/lib/libsmpl_ompl_interface.so[0m
 [ 50%] Built target smpl_ompl_interface
-[35m[1mScanning dependencies of target smpl_ompl_test[0m
-[ 75%] [32mBuilding CXX object CMakeFiles/smpl_ompl_test.dir/src/smpl_ompl.cpp.o[0m
-[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_ompl_interface/lib/smpl_ompl_interface/smpl_ompl_test[0m
 [100%] Built target smpl_ompl_test

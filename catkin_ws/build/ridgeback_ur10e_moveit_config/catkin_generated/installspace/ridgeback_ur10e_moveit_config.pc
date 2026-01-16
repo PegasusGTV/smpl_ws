@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/install
+
+Name: ridgeback_ur10e_moveit_config
+Description: Description of ridgeback_ur10e_moveit_config
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

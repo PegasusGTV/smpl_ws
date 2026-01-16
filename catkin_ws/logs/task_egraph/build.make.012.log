@@ -1,0 +1,120 @@
+[35m[1mScanning dependencies of target research_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/research_node.dir/src/research_node.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o[0m
+In file included from [01m[K/home/ros/project/catkin_ws/src/task_egraph/../smpl/sbpl_collision_checking/include/sbpl_collision_checking/collision_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/src/collision_space_scene.h:13[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/src/collision_space_scene.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/sbpl/planners/adplanner.h:37[m[K,
+                 from [01m[K/opt/ros/noetic/include/sbpl/headers.h:55[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/../smpl/smpl_ros/include/smpl/ros/planner_interface.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/src/research_node.cpp:46[m[K:
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:[m[K In destructor ‘[01m[KCMDPACTION::~CMDPACTION()[m[K’:
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:68:37:[m[K [01;35m[Kwarning: [m[Kthrow will always call terminate() [[01;35m[K-Wterminate[m[K]
+   68 |             throw SBPL_Exception(msg[01;35m[K)[m[K;
+      |                                     [01;35m[K^[m[K
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:68:37:[m[K [01;36m[Knote: [m[Kin C++11 destructors default to noexcept
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:[m[K In destructor ‘[01m[KCMDPSTATE::~CMDPSTATE()[m[K’:
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:105:37:[m[K [01;35m[Kwarning: [m[Kthrow will always call terminate() [[01;35m[K-Wterminate[m[K]
+  105 |             throw SBPL_Exception(msg[01;35m[K)[m[K;
+      |                                     [01;35m[K^[m[K
+[01m[K/opt/ros/noetic/include/sbpl/utils/mdp.h:105:37:[m[K [01;36m[Knote: [m[Kin C++11 destructors default to noexcept
+In file included from [01m[K/home/ros/project/catkin_ws/src/task_egraph/../smpl/smpl_ros/include/smpl/ros/planner_interface.h:55[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/src/research_node.cpp:46[m[K:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/task_egraph/../smpl/smpl_ros/include/smpl/ros/planner_interface.h:61[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/task_egraph/src/research_node.cpp:46[m[K:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/devel/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/task_egraph/lib/task_egraph/research_node[0m
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `FillGoalConstraint(std::vector<double, std::allocator<double> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, moveit_msgs::Constraints_<std::allocator<void> >&)':
+research_node.cpp:(.text+0x3aa): undefined reference to `leatherman::printPoseMsg(geometry_msgs::Pose_<std::allocator<void> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `SetupRobotModel(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, RobotModelConfig const&)':
+research_node.cpp:(.text+0x3f93): undefined reference to `smpl::KDLRobotModel::init(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `main':
+research_node.cpp:(.text+0x44fc): undefined reference to `smpl::VisualizerROS::VisualizerROS(ros::NodeHandle const&, unsigned long)'
+/usr/bin/ld: research_node.cpp:(.text+0x51a7): undefined reference to `smpl::collision::CollisionModelConfig::Load(ros::NodeHandle const&, smpl::collision::CollisionModelConfig&)'
+/usr/bin/ld: research_node.cpp:(.text+0x5322): undefined reference to `smpl::collision::CollisionSpace::init(smpl::OccupancyGrid*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, smpl::collision::CollisionModelConfig const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&)'
+/usr/bin/ld: research_node.cpp:(.text+0x55cc): undefined reference to `smpl::collision::CollisionSpace::setAllowedCollisionMatrix(collision_detection::AllowedCollisionMatrix const&)'
+/usr/bin/ld: research_node.cpp:(.text+0x5bab): undefined reference to `smpl::urdf::InitRobotState(smpl::urdf::RobotState*, smpl::urdf::RobotModel const*, bool, bool)'
+/usr/bin/ld: research_node.cpp:(.text+0x5c20): undefined reference to `smpl::urdf::GetVariable(smpl::urdf::RobotModel const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const*)'
+/usr/bin/ld: research_node.cpp:(.text+0x5f03): undefined reference to `smpl::urdf::SetVariablePosition(smpl::urdf::RobotState*, smpl::urdf::JointVariable const*, double)'
+/usr/bin/ld: research_node.cpp:(.text+0x5f21): undefined reference to `smpl::urdf::GetVariablePositions(smpl::urdf::RobotState const*)'
+/usr/bin/ld: research_node.cpp:(.text+0x5f57): undefined reference to `smpl::urdf::SetReferenceState(smpl::urdf::URDFRobotModel*, double const*)'
+/usr/bin/ld: research_node.cpp:(.text+0x60c8): undefined reference to `smpl::collision::CollisionSpace::setWorldToModelTransform(Eigen::Transform<double, 3, 1, 0> const&)'
+/usr/bin/ld: research_node.cpp:(.text+0x616a): undefined reference to `smpl::collision::CollisionSpace::getCollisionRobotVisualization()'
+/usr/bin/ld: research_node.cpp:(.text+0x622f): undefined reference to `smpl::collision::CollisionSpace::getCollisionWorldVisualization() const'
+/usr/bin/ld: research_node.cpp:(.text+0x62f4): undefined reference to `smpl::collision::CollisionSpace::getOccupiedVoxelsVisualization() const'
+/usr/bin/ld: research_node.cpp:(.text+0x6584): undefined reference to `smpl::PlannerInterface::PlannerInterface(smpl::RobotModel*, smpl::CollisionChecker*, smpl::OccupancyGrid*)'
+/usr/bin/ld: research_node.cpp:(.text+0x6e2f): undefined reference to `smpl::PlannerInterface::init(smpl::PlanningParams const&)'
+/usr/bin/ld: research_node.cpp:(.text+0x773e): undefined reference to `smpl::PlannerInterface::solve(moveit_msgs::PlanningScene_<std::allocator<void> > const&, moveit_msgs::MotionPlanRequest_<std::allocator<void> > const&, moveit_msgs::MotionPlanResponse_<std::allocator<void> >&, bool)'
+/usr/bin/ld: research_node.cpp:(.text+0x7887): undefined reference to `smpl::PlannerInterface::getPlannerStats[abi:cxx11]()'
+/usr/bin/ld: research_node.cpp:(.text+0x7cdb): undefined reference to `smpl::collision::CollisionSpace::getCollisionRobotVisualization(std::vector<double, std::allocator<double> > const&)'
+/usr/bin/ld: research_node.cpp:(.text+0x7efa): undefined reference to `smpl::PlannerInterface::~PlannerInterface()'
+/usr/bin/ld: research_node.cpp:(.text+0x7f54): undefined reference to `smpl::collision::CollisionSpace::~CollisionSpace()'
+/usr/bin/ld: research_node.cpp:(.text+0x8f59): undefined reference to `smpl::PlannerInterface::~PlannerInterface()'
+/usr/bin/ld: research_node.cpp:(.text+0x8fe9): undefined reference to `smpl::collision::CollisionSpace::~CollisionSpace()'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `smpl::KDLRobotModel::KDLRobotModel()':
+research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x3f): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x5b): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x71): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x8d): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x9f): undefined reference to `vtable for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0xb7): undefined reference to `vtable for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0xcb): undefined reference to `vtable for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0xdf): undefined reference to `vtable for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0xe9): undefined reference to `vtable for smpl::KDLRobotModel'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o:research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x101): more undefined references to `vtable for smpl::KDLRobotModel' follow
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `smpl::KDLRobotModel::KDLRobotModel()':
+research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x328): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x33e): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x35a): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl13KDLRobotModelC1Ev[_ZN4smpl13KDLRobotModelC1Ev]+0x37f): undefined reference to `VTT for smpl::KDLRobotModel'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `smpl::collision::CollisionSpace::CollisionSpace()':
+research_node.cpp:(.text._ZN4smpl9collision14CollisionSpaceC1Ev[_ZN4smpl9collision14CollisionSpaceC1Ev]+0x24): undefined reference to `VTT for smpl::collision::CollisionSpace'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl9collision14CollisionSpaceC1Ev[_ZN4smpl9collision14CollisionSpaceC1Ev]+0x36): undefined reference to `vtable for smpl::collision::CollisionSpace'
+/usr/bin/ld: research_node.cpp:(.text._ZN4smpl9collision14CollisionSpaceC1Ev[_ZN4smpl9collision14CollisionSpaceC1Ev]+0x44): undefined reference to `vtable for smpl::collision::CollisionSpace'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/research_node.cpp.o: in function `smpl::VisualizerROS::~VisualizerROS()':
+research_node.cpp:(.text._ZN4smpl13VisualizerROSD2Ev[_ZN4smpl13VisualizerROSD5Ev]+0x13): undefined reference to `vtable for smpl::VisualizerROS'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::SetRobotState(moveit_msgs::RobotState_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x134e): undefined reference to `smpl::collision::CollisionSpace::setJointPosition(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::AddCollisionObjectMsg(moveit_msgs::CollisionObject_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x1ba4): undefined reference to `smpl::collision::WorldCollisionModel::hasObjectWithName(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::AppendCollisionObjectMsg(moveit_msgs::CollisionObject_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x2eef): undefined reference to `smpl::collision::CollisionSpace::insertShapes(smpl::collision::CollisionObject const*)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::MoveCollisionObjectMsg(moveit_msgs::CollisionObject_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x3167): undefined reference to `smpl::collision::CollisionSpace::moveShapes(smpl::collision::CollisionObject const*)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::ProcessAttachedCollisionObject(moveit_msgs::AttachedCollisionObject_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x3dca): undefined reference to `smpl::collision::CollisionSpace::attachObject(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<std::shared_ptr<shapes::Shape const>, std::allocator<std::shared_ptr<shapes::Shape const> > > const&, std::vector<Eigen::Transform<double, 3, 1, 0>, Eigen::aligned_allocator<Eigen::Transform<double, 3, 1, 0> > > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: collision_space_scene.cpp:(.text+0x3e09): undefined reference to `smpl::collision::CollisionSpace::detachObject(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: CMakeFiles/research_node.dir/src/collision_space_scene.cpp.o: in function `CollisionSpaceScene::UpdatePlanningScene(moveit_msgs::PlanningScene_<std::allocator<void> > const&)':
+collision_space_scene.cpp:(.text+0x4aa6): undefined reference to `smpl::collision::CollisionSpace::updateAllowedCollisionMatrix(collision_detection::AllowedCollisionMatrix const&)'
+/usr/bin/ld: collision_space_scene.cpp:(.text+0x4ac5): undefined reference to `smpl::collision::CollisionSpace::setAllowedCollisionMatrix(collision_detection::AllowedCollisionMatrix const&)'
+collect2: error: ld returned 1 exit status
+make[2]: *** [CMakeFiles/research_node.dir/build.make:202: /home/ros/project/catkin_ws/devel/.private/task_egraph/lib/task_egraph/research_node] Error 1
+make[1]: *** [CMakeFiles/Makefile2:309: CMakeFiles/research_node.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

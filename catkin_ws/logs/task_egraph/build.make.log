@@ -1,2 +1,2 @@
-[35m[1mScanning dependencies of target task_egraph_xacro_generated_to_devel_space_[0m
-Built target task_egraph_xacro_generated_to_devel_space_
+[ 33%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/task_egraph/lib/task_egraph/research_node[0m
+[100%] Built target research_node

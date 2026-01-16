@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/scene_builder/share/common-lisp/ros/scene_builder/srv/_package_UpdateObjectPose.lisp

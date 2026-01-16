@@ -1,0 +1,1 @@
+/home/ros/project/catkin_ws/devel/.private/ridgeback_ur10e_moveit_config/lib/pkgconfig/ridgeback_ur10e_moveit_config.pc

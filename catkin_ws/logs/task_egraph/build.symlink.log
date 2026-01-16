@@ -1,3 +1,4 @@
 Symlinking /home/ros/project/catkin_ws/devel/share/task_egraph/cmake/task_egraphConfig-version.cmake
 Symlinking /home/ros/project/catkin_ws/devel/share/task_egraph/cmake/task_egraphConfig.cmake
 Symlinking /home/ros/project/catkin_ws/devel/lib/pkgconfig/task_egraph.pc
+Symlinking /home/ros/project/catkin_ws/devel/lib/task_egraph/research_node

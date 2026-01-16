@@ -1,0 +1,19 @@
+# We manually define the namespace here to be 100% sure
+robot_model:
+  group_name: manipulator
+  
+  planning_joints:
+    - ur_arm_shoulder_pan_joint
+    - ur_arm_shoulder_lift_joint
+    - ur_arm_elbow_joint
+    - ur_arm_wrist_1_joint
+    - ur_arm_wrist_2_joint
+    - ur_arm_wrist_3_joint
+
+  kinematics_frame: ur_arm_base_link
+  chain_tip_link: ur_arm_tool0
+
+planning:
+  mprim_filename: package://task_egraph/config/ur10.mprim
+  use_3d_a_star: false
+  epsilon: 100.0

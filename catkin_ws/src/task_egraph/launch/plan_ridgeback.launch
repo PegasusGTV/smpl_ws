@@ -1,0 +1,20 @@
+<launch>
+    <arg name="debug" default="false"/>
+    <arg unless="$(arg debug)" name="launch-prefix" value=""/>
+    <arg     if="$(arg debug)" name="launch-prefix" value="gdb ex --args"/>
+
+    <param name="robot_description" textfile="$(find task_egraph)/urdf/ridgeback_ur10e/ridgeback_ur10e.urdf" />
+    <param name="robot_description_semantic" textfile="$(find task_egraph)/urdf/ridgeback_ur10e/ridgeback_ur10e.srdf" />
+
+    <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find task_egraph)/config/view_robot.rviz" />
+
+    <node pkg="smpl_test" type="callPlanner" name="call_planner" output="screen" launch-prefix="$(arg launch-prefix)">
+        
+        <rosparam command="load" file="$(find task_egraph)/config/ridgeback_ur10e_planning.yaml"/>
+
+        <rosparam command="load" file="$(find task_egraph)/config/ridgeback_ur10e_collision.yaml"/>
+
+        <param name="planning_frame" value="ur_arm_base_link"/>
+    </node>
+</launch>

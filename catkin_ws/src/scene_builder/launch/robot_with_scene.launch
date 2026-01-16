@@ -1,0 +1,13 @@
+<launch>
+    <!-- Load params -->
+    <rosparam command="load" file="$(find scene_builder)/config/objects.yaml"/>
+    <!-- Launch MoveIt demo -->
+    <include file="$(find hc10dtp_multiple_arms_moveit_config)/launch/demo.launch" />
+
+    <!-- Launch the scene_builder service node -->
+    <node name="scene_builder_node" pkg="scene_builder" type="scene_builder_node" output="screen" />
+
+    <!-- Launch the client with a delay -->
+    <node pkg="scene_builder" type="scene_builder_frame" name="scene_builder_frame" args="10" output="screen" />
+
+</launch>

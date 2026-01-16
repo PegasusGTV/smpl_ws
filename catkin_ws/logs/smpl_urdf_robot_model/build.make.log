@@ -1,28 +1,2 @@
-[35m[1mScanning dependencies of target smpl_urdf_robot_model[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/smpl_urdf_robot_model.dir/src/robot_state_bounds.cpp.o[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/smpl_urdf_robot_model.dir/src/robot_state_visualization.cpp.o[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/smpl_urdf_robot_model.dir/src/robot_state.cpp.o[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/smpl_urdf_robot_model.dir/src/robot_model.cpp.o[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/smpl_urdf_robot_model.dir/src/urdf_robot_model.cpp.o[0m
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:[m[K In function ‘[01m[Ksmpl::Isometry3 smpl::urdf::ComputeJointTransform(const smpl::urdf::Joint*, const double*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:32:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
-   32 |     [01;35m[Kdefault[m[K:
-      |     [01;35m[K^~~~~~~[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:[m[K In lambda function:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:212:9:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
-  212 |         [01;35m[K}[m[K;
-      |         [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:[m[K In function ‘[01m[Kdouble smpl::urdf::GetDefaultPosition(const smpl::urdf::RobotModel*, const smpl::urdf::JointVariable*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:851:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
-  851 | [01;35m[K}[m[K
-      | [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state_visualization.cpp:[m[K In function ‘[01m[Ksmpl::visual::Shape smpl::urdf::MakeShapeVisualization(const smpl::urdf::Shape*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state_visualization.cpp:37:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
-   37 | [01;35m[K}[m[K
-      | [01;35m[K^[m[K
-[ 75%] [32m[1mLinking CXX shared library /home/ros/project/catkin_ws/devel/.private/smpl_urdf_robot_model/lib/libsmpl_urdf_robot_model.so[0m
 [ 75%] Built target smpl_urdf_robot_model
-[35m[1mScanning dependencies of target robot_model_test[0m
-[ 87%] [32mBuilding CXX object CMakeFiles/robot_model_test.dir/src/robot_model_test.cpp.o[0m
-[100%] [32m[1mLinking CXX executable /home/ros/project/catkin_ws/devel/.private/smpl_urdf_robot_model/lib/smpl_urdf_robot_model/robot_model_test[0m
 [100%] Built target robot_model_test
