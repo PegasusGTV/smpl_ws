@@ -1,21 +1,21 @@
 [35m[1mScanning dependencies of target sbpl_collision_checking[0m
-[ 22%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_operations.cpp.o[0m
-[ 22%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/attached_bodies_collision_model.cpp.o[0m
-[ 22%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_model_config.cpp.o[0m
-[ 22%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/base_collision_models.cpp.o[0m
-[ 27%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_space.cpp.o[0m
-[ 33%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/attached_bodies_collision_state.cpp.o[0m
-[ 38%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/base_collision_states.cpp.o[0m
-[ 44%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/conversions.cpp.o[0m
-[ 50%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/robot_collision_model.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/attached_bodies_collision_model.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/attached_bodies_collision_state.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/base_collision_models.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/base_collision_states.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_model_config.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/conversions.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/robot_collision_model.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_space.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/collision_operations.cpp.o[0m
 [ 55%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/robot_motion_collision_model.cpp.o[0m
-[ 61%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/shape_visualization.cpp.o[0m
-[ 66%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/robot_collision_state.cpp.o[0m
-[ 72%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/world_collision_detector.cpp.o[0m
-[ 77%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/self_collision_model.cpp.o[0m
-[ 83%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/types.cpp.o[0m
-[ 88%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/world_collision_model.cpp.o[0m
-[ 94%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/voxel_operations.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/robot_collision_state.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/self_collision_model.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/shape_visualization.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/types.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/voxel_operations.cpp.o[0m
+[ 88%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/world_collision_detector.cpp.o[0m
+[ 94%] [32mBuilding CXX object CMakeFiles/sbpl_collision_checking.dir/src/world_collision_model.cpp.o[0m
 [01m[K/home/ros/project/catkin_ws/src/smpl/sbpl_collision_checking/src/shape_visualization.cpp:[m[K In function ‘[01m[Kbool smpl::collision::MakeCollisionShapeMarker(const smpl::collision::CollisionShape&, visualization_msgs::Marker&)[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/sbpl_collision_checking/src/shape_visualization.cpp:28:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
    28 | [01;35m[K}[m[K

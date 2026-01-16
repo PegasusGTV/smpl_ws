@@ -1,4 +1,4 @@
-Linked: (/home/ros/project/catkin_ws/devel/.private/smpl_ros/share/smpl_ros/cmake/smpl_rosConfig.cmake, /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig.cmake)
-Linked: (/home/ros/project/catkin_ws/devel/.private/smpl_ros/share/smpl_ros/cmake/smpl_rosConfig-version.cmake, /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig-version.cmake)
-Linked: (/home/ros/project/catkin_ws/devel/.private/smpl_ros/lib/libsmpl_ros.so, /home/ros/project/catkin_ws/devel/lib/libsmpl_ros.so)
-Linked: (/home/ros/project/catkin_ws/devel/.private/smpl_ros/lib/pkgconfig/smpl_ros.pc, /home/ros/project/catkin_ws/devel/lib/pkgconfig/smpl_ros.pc)
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig.cmake
+Symlinking /home/ros/project/catkin_ws/devel/share/smpl_ros/cmake/smpl_rosConfig-version.cmake
+Symlinking /home/ros/project/catkin_ws/devel/lib/libsmpl_ros.so
+Symlinking /home/ros/project/catkin_ws/devel/lib/pkgconfig/smpl_ros.pc

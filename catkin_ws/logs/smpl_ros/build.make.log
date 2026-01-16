@@ -1,1 +1,8 @@
+[35m[1mScanning dependencies of target smpl_ros[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/smpl_ros.dir/src/debug/marker_conversions.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/smpl_ros.dir/src/debug/visualizer_ros.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/smpl_ros.dir/src/ros/factories.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/smpl_ros.dir/src/ros/planner_interface.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/smpl_ros.dir/src/ros/propagation_distance_field.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/ros/project/catkin_ws/devel/.private/smpl_ros/lib/libsmpl_ros.so[0m
 [100%] Built target smpl_ros

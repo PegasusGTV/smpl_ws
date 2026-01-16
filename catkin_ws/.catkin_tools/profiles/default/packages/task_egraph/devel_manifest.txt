@@ -1,0 +1,4 @@
+task_egraph
+/home/ros/project/catkin_ws/devel/.private/task_egraph/share/task_egraph/cmake/task_egraphConfig-version.cmake /home/ros/project/catkin_ws/devel/share/task_egraph/cmake/task_egraphConfig-version.cmake
+/home/ros/project/catkin_ws/devel/.private/task_egraph/share/task_egraph/cmake/task_egraphConfig.cmake /home/ros/project/catkin_ws/devel/share/task_egraph/cmake/task_egraphConfig.cmake
+/home/ros/project/catkin_ws/devel/.private/task_egraph/lib/pkgconfig/task_egraph.pc /home/ros/project/catkin_ws/devel/lib/pkgconfig/task_egraph.pc

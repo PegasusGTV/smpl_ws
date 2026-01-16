@@ -1,0 +1,8 @@
+prefix=/home/ros/project/catkin_ws/install
+
+Name: task_egraph
+Description: Description of task_egraph
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

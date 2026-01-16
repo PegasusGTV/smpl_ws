@@ -1,3 +1,7 @@
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:[m[K In function ‘[01m[Ksmpl::Isometry3 smpl::urdf::ComputeJointTransform(const smpl::urdf::Joint*, const double*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:32:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+   32 |     [01;35m[Kdefault[m[K:
+      |     [01;35m[K^~~~~~~[m[K
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:[m[K In lambda function:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:212:9:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
   212 |         [01;35m[K}[m[K;
@@ -6,10 +10,6 @@
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_model.cpp:851:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
   851 | [01;35m[K}[m[K
       | [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:[m[K In function ‘[01m[Ksmpl::Isometry3 smpl::urdf::ComputeJointTransform(const smpl::urdf::Joint*, const double*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state.cpp:32:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
-   32 |     [01;35m[Kdefault[m[K:
-      |     [01;35m[K^~~~~~~[m[K
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state_visualization.cpp:[m[K In function ‘[01m[Ksmpl::visual::Shape smpl::urdf::MakeShapeVisualization(const smpl::urdf::Shape*)[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl_urdf_robot_model/src/robot_state_visualization.cpp:37:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
    37 | [01;35m[K}[m[K

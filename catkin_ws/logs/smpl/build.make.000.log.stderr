@@ -1,32 +1,41 @@
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_base.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/adaptive_workspace_lattice.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/adaptive_workspace_lattice.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_base.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/adaptive_workspace_lattice.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/adaptive_workspace_lattice.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/collision_checker.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/post_processing.h:40[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/post_processing.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_cbs.h:52[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_cbs.cpp:34[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/collision_checker.cpp:33[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   107 |     [01;35m[K}[m[K;
@@ -53,13 +62,52 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_cbs.h:57[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_cbs.cpp:34[m[K:
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/action_space.cpp:35[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
       |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/action_space.cpp:35[m[K:
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:54[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:[m[K In member function ‘[01m[Kvirtual bool smpl::ManipLattice::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:145:78:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  145 |     bool disablePathConstraints() override { m_have_path_constraint = false; [01;35m[K}[m[K;
+      |                                                                              [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_cbs.h:52[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_cbs.cpp:34[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_cbs.h:57[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_cbs.cpp:34[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
@@ -94,54 +142,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/grap
   448 | [01;35m[K}[m[K
       | [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_base.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/adaptive_workspace_lattice.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/adaptive_workspace_lattice.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_base.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/adaptive_workspace_lattice.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/adaptive_workspace_lattice.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:54[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:[m[K In member function ‘[01m[Kvirtual bool smpl::ManipLattice::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:145:78:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  145 |     bool disablePathConstraints() override { m_have_path_constraint = false; [01;35m[K}[m[K;
-      |                                                                              [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/robot_planning_space.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
@@ -160,6 +160,26 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/grap
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
       |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/simple_workspace_lattice_action_space.cpp:8[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/simple_workspace_lattice_action_space.cpp:8[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:49[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_egraph.h:37[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_egraph.cpp:30[m[K:
@@ -178,77 +198,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:54[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_egraph.h:37[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_egraph.cpp:30[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice.cpp:33[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_egraph.h:37[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_egraph.cpp:30[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:[m[K In member function ‘[01m[Kvirtual bool smpl::ManipLattice::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:145:78:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  145 |     bool disablePathConstraints() override { m_have_path_constraint = false; [01;35m[K}[m[K;
-      |                                                                              [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_egraph.h:5[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice_egraph.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/attractor_heuristic.h:33[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/attractor_heuristic.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_egraph.h:5[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice_egraph.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/attractor_heuristic.h:33[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/attractor_heuristic.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
@@ -268,9 +217,14 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_action_space.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_action_space.cpp:33[m[K:
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_egraph.h:37[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_egraph.cpp:30[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:[m[K In member function ‘[01m[Kvirtual bool smpl::ManipLattice::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:145:78:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  145 |     bool disablePathConstraints() override { m_have_path_constraint = false; [01;35m[K}[m[K;
+      |                                                                              [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice.cpp:33[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   107 |     [01;35m[K}[m[K;
@@ -289,6 +243,49 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
       |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_egraph.h:5[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice_egraph.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_action_space.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_action_space.cpp:33[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice_egraph.h:5[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/workspace_lattice_egraph.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:54[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice_action_space.h:49[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/manip_lattice_action_space.cpp:33[m[K:
@@ -298,8 +295,8 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
       |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/bfs_heuristic.h:42[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/bfs_heuristic.cpp:32[m[K:
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/attractor_heuristic.h:33[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/attractor_heuristic.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   107 |     [01;35m[K}[m[K;
@@ -318,8 +315,33 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/manip_lattice.h:145:78:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   145 |     bool disablePathConstraints() override { m_have_path_constraint = false; [01;35m[K}[m[K;
       |                                                                              [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/simple_workspace_lattice_action_space.cpp:8[m[K:
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/attractor_heuristic.h:33[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/attractor_heuristic.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/bfs_heuristic.h:42[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/bfs_heuristic.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/egraph_bfs_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/egraph_bfs_heuristic.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   107 |     [01;35m[K}[m[K;
@@ -339,28 +361,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
       |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/workspace_lattice.h:49[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/graph/simple_workspace_lattice_action_space.cpp:8[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/egraph_bfs_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/egraph_bfs_heuristic.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/egraph_bfs_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/egraph_bfs_heuristic.cpp:32[m[K:
@@ -384,13 +384,22 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/generic_egraph_heuristic.h:38[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/generic_egraph_heuristic.cpp:34[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/joint_dist_heuristic.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/joint_dist_heuristic.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/euclid_dist_heuristic.h:36[m[K,
@@ -407,6 +416,20 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/joint_dist_heuristic.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/joint_dist_heuristic.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/generic_egraph_heuristic.h:38[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/generic_egraph_heuristic.cpp:34[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/euclid_dist_heuristic.h:36[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/euclid_dist_heuristic.cpp:32[m[K:
@@ -431,29 +454,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
       |     [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/robot_heuristic.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/joint_dist_heuristic.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/joint_dist_heuristic.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/joint_dist_heuristic.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/joint_dist_heuristic.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
@@ -497,6 +497,13 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/zero_heuristic.h:33[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/zero_heuristic.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/sparse_egraph_dijkstra_heuristic.h:44[m[K,
@@ -513,13 +520,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
   113 |     [01;35m[K}[m[K;
       |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/zero_heuristic.h:33[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/zero_heuristic.cpp:32[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/sparse_egraph_dijkstra_heuristic.h:44[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/heuristic/sparse_egraph_dijkstra_heuristic.cpp:32[m[K:
@@ -610,52 +610,6 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
       |                                            [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_arastar.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_arastar.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_arastar.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_arastar.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_mhastar.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_mhastar.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  107 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  110 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-  113 |     [01;35m[K}[m[K;
-      |     [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_mhastar.h:36[m[K,
-                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_mhastar.cpp:1[m[K:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
-[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
-   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
-      |                                            [01;35m[K^[m[K
-In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/adaptive_planner.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/adaptive_planner.cpp:32[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
@@ -672,6 +626,52 @@ In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/
       |     [01;35m[K^[m[K
 In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/adaptive_planner.h:43[m[K,
                  from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/adaptive_planner.cpp:32[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_mhastar.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_mhastar.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_mhastar.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_mhastar.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;
+      |                                            [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:43[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_arastar.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_arastar.cpp:1[m[K:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual const string& smpl::CollisionChecker::getReferenceFrame() const[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:107:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  107 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::insertObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:110:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  110 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:[m[K In member function ‘[01m[Kvirtual bool smpl::CollisionChecker::removeObject(const smpl::collision::CollisionObject*)[m[K’:
+[01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/collision_checker.h:113:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+  113 |     [01;35m[K}[m[K;
+      |     [01;35m[K^[m[K
+In file included from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/heuristic/robot_heuristic.h:44[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/search/lazy_arastar.h:36[m[K,
+                 from [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/src/search/lazy_arastar.cpp:1[m[K:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:[m[K In member function ‘[01m[Kvirtual bool smpl::RobotPlanningSpace::disablePathConstraints()[m[K’:
 [01m[K/home/ros/project/catkin_ws/src/smpl/smpl/include/smpl/graph/robot_planning_space.h:72:44:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
    72 |     virtual bool disablePathConstraints() {[01;35m[K}[m[K;

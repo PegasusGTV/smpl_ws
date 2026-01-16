@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro" name="ur10_planning_scene">
+
+  <xacro:include filename="$(find ur_description)/urdf/inc/ur10_macro.xacro" />
+  <xacro:include filename="$(find robotiq_description)/urdf/robotiq_85_gripper.urdf.xacro" />
+
+  <link name="world" />
+
+  <link name="table">
+    <visual>
+      <geometry> <box size="1.2 1.2 0.8" /> </geometry>
+      <material name="Brown"> <color rgba="0.6 0.4 0.2 1.0"/> </material>
+    </visual>
+    <collision>
+      <geometry> <box size="1.2 1.2 0.8" /> </geometry>
+    </collision>
+  </link>
+
+  <joint name="world_to_table" type="fixed">
+    <parent link="world" />
+    <child link="table" />
+    <origin xyz="0 0 0.4" rpy="0 0 0" />
+  </joint>
+
+  <joint name="table_to_robot" type="fixed">
+    <parent link="table" />
+    <child link="base_link" />
+    <origin xyz="0 -0.4 0.4" rpy="0 0 0" />
+  </joint>
+
+  <xacro:ur10_robot prefix=""/>
+
+  <xacro:robotiq_85_gripper prefix="" parent="tool0">
+    <origin xyz="0 0 0" rpy="0 -1.5708 0" /> </xacro:robotiq_85_gripper>
+
+  <link name="target_block">
+    <visual>
+      <geometry> <box size="0.05 0.05 0.1" /> </geometry> <material name="Red"> <color rgba="1.0 0.0 0.0 1.0"/> </material>
+    </visual>
+    <collision>
+      <geometry> <box size="0.05 0.05 0.1" /> </geometry>
+    </collision>
+  </link>
+
+  <joint name="table_to_block" type="fixed">
+    <parent link="table" />
+    <child link="target_block" />
+    <origin xyz="0 0.3 0.45" rpy="0 0 0" />
+  </joint>
+
+</robot>

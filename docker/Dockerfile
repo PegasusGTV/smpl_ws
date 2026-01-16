@@ -83,6 +83,7 @@ RUN mkdir -p ${HOME}/catkin_ws/src && \
     echo "source ${HOME}/catkin_ws/devel/setup.bash || true" >> ${HOME}/.bashrc && \
     echo "export QT_X11_NO_MITSHM=1" >> ${HOME}/.bashrc
 
+
 # Entry script to source ROS and overlay
 USER root
 COPY ros_entrypoint.sh /ros_entrypoint.sh
